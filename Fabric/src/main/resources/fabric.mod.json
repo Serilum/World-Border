@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "worldborder",
-  "version": "5.0",
+  "version": "6.0",
 
   "name": "World Border",
   "description": "Allows the creation of a configurable world border for each dimension, limiting the world size.",
@@ -17,19 +17,20 @@
 
   "environment": "*",
   "entrypoints": { "main": [ "com.serilum.worldborder.ModFabric" ], "modmenu": [ "com.serilum.worldborder.fabric.config.IntegrateModMenu" ] },
+  "mixins": [ "worldborder.mixins.json" ],
 
   "depends": {
     "fabricloader": ">=0.18.0",
     "fabric-api": "*",
     "minecraft": ">=26.3",
     "java": ">=25",
-    "collective": ">=8.40"
+    "collective": ">=8.91"
   },
 
   "custom": {
     "modmenu": {
       "links": {
-        "Donate <3" : "https://serilum.com/donate"
+        "❤ Patreon" : "https://link.serilum.com/patreon"
       }
     }
   },
@@ -41,8 +42,6 @@
 	  "If you would like to contribute too, check out https://serilum.com/donate",
 	  " ",
 	  "Membership sponsors:",
-	  " Andrean Olgo",
-	  " AnyankaT",
 	  " aternosorg",
 	  " Cherriesaurus",
 	  " Linda Jansen",

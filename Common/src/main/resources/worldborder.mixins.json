@@ -4,13 +4,11 @@
   "package": "com.serilum.worldborder.mixin",
   "compatibilityLevel": "JAVA_17",
   "mixins": [
-
   ],
   "client": [
-  
+    "LevelRendererMixin"
   ],
   "server": [
-
   ],
   "injectors": {
     "defaultRequire": 1

@@ -1,6 +1,6 @@
 package com.serilum.worldborder.mixin;
 
-import com.natamus.collective.objects.IdBounds;
+import com.serilum.collective.objects.IdBounds;
 import com.serilum.worldborder.util.Util;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.multiplayer.ClientLevel;

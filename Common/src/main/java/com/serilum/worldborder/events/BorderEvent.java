@@ -1,7 +1,7 @@
 package com.serilum.worldborder.events;
 
-import com.natamus.collective.functions.MessageFunctions;
-import com.natamus.collective.objects.IdBounds;
+import com.serilum.collective.functions.MessageFunctions;
+import com.serilum.collective.objects.IdBounds;
 import com.serilum.worldborder.config.ConfigHandler;
 import com.serilum.worldborder.util.Util;
 import net.minecraft.ChatFormatting;

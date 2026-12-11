@@ -2,16 +2,15 @@ package com.serilum.worldborder.util;
 
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
-import com.natamus.collective.functions.BlockPosFunctions;
-import com.natamus.collective.functions.ConfigFunctions;
-import com.natamus.collective.functions.WorldFunctions;
-import com.natamus.collective.objects.IdBounds;
+import com.serilum.collective.functions.BlockPosFunctions;
+import com.serilum.collective.functions.ConfigFunctions;
+import com.serilum.collective.functions.WorldFunctions;
+import com.serilum.collective.objects.IdBounds;
 import com.serilum.worldborder.config.ConfigHandler;
 import com.serilum.worldborder.data.Variables;
 import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
-import net.minecraft.util.Mth;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Blocks;
@@ -76,7 +75,7 @@ public class Util {
 			return 0.0;
 		}
 
-		return Mth.clamp(Math.pow(1.0 - distanceToWalls / renderDistance, 4.0), 0.0, 1.0);
+		return Math.clamp(Math.pow(1.0 - distanceToWalls / renderDistance, 4.0), 0.0, 1.0);
 	}
 
 	public static boolean isInside(int coordinate, Integer negativeBorder, Integer positiveBorder) {
@@ -275,7 +274,7 @@ public class Util {
 			}
 		}
 
-		int pocketY = Mth.clamp(currentY, lowestY + 5, roofHeight - 6);
+		int pocketY = Math.clamp(currentY, lowestY + 5, roofHeight - 6);
 		return new BlockPos(x, pocketY, z);
 	}
 

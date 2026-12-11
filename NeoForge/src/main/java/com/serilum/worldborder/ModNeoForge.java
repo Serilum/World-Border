@@ -1,7 +1,7 @@
 package com.serilum.worldborder;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.worldborder.neoforge.config.IntegrateNeoForgeConfig;
 import com.serilum.worldborder.neoforge.events.NeoForgeBorderEvent;
 import com.serilum.worldborder.util.Reference;

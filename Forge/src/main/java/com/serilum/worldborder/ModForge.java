@@ -1,7 +1,7 @@
 package com.serilum.worldborder;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.worldborder.forge.config.IntegrateForgeConfig;
 import com.serilum.worldborder.forge.events.ForgeBorderEvent;
 import com.serilum.worldborder.util.Reference;

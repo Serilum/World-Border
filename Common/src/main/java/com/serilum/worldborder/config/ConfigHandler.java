@@ -1,6 +1,6 @@
 package com.serilum.worldborder.config;
 
-import com.natamus.collective.config.DuskConfig;
+import com.serilum.collective.config.DuskConfig;
 import com.serilum.worldborder.util.Reference;
 import com.serilum.worldborder.util.Util;
 

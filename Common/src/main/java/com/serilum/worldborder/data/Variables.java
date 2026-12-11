@@ -1,6 +1,6 @@
 package com.serilum.worldborder.data;
 
-import com.natamus.collective.objects.IdBounds;
+import com.serilum.collective.objects.IdBounds;
 
 import java.util.HashMap;
 

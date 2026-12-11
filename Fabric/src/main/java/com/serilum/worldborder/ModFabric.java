@@ -1,8 +1,8 @@
 package com.serilum.worldborder;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
-import com.natamus.collective.fabric.callbacks.CollectivePlayerEvents;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
+import com.serilum.collective.fabric.callbacks.CollectivePlayerEvents;
 import com.serilum.worldborder.events.BorderEvent;
 import com.serilum.worldborder.util.Reference;
 import net.fabricmc.api.ModInitializer;
